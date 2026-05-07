@@ -1,0 +1,20 @@
+[
+  {
+    "product_id": "P001",
+    "product_name": "Laptop",
+    "price": 1200,
+    "stock": 50
+  },
+  {
+    "product_id": "P002",
+    "product_name": "Monitor",
+    "price": 350,
+    "stock": 120
+  },
+  {
+    "product_id": "P003",
+    "product_name": "Keyboard",
+    "price": 80,
+    "stock": 300
+  }
+]
